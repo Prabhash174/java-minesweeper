@@ -1,0 +1,11 @@
+# Compiled Java files
+*.class
+
+# Archives
+*.zip
+*.jar
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
